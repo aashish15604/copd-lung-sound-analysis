@@ -1,0 +1,6 @@
+venv/
+data/
+*.npz
+__pycache__/
+loss.png
+.ipynb_checkpoints/

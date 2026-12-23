@@ -65,6 +65,7 @@ It cannot diagnose COPD. Any result must be reviewed by a qualified doctor.</div
 
 uploaded = st.file_uploader("Upload a lung sound recording (.wav, at least 5 seconds)",
                             type=["wav"])
+st.caption("Please don't upload real patient recordings. This app does not save uploaded files.")
 
 if uploaded is None:
     steps = [("📤", "1. Upload", "Add a .wav lung sound recording."),

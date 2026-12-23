@@ -12,6 +12,14 @@ A Python pipeline and Streamlit app that compares a lung sound recording with pa
 - **Honest result:** with proper patient-level evaluation the signal is **weak**. Logistic regression reaches AUC 0.78 and finds about half of the COPD patients. The CNN did not beat it.
 - **Main lessons:** split by patient, check for recording-device bias, keep a test set untouched, and report weak results as they are.
 
+## App preview
+
+| COPD recording, scored COPD-like (hit) | COPD recording, scored non-COPD-like (miss) | Non-COPD recording, scored non-COPD-like |
+|---|---|---|
+| ![hit](screenshots/result-copd-hit.png) | ![miss](screenshots/result-copd-miss.png) | ![non-COPD](screenshots/result-non-copd.png) |
+
+All three recordings come from the training data. The miss is shown on purpose: in cross-validation the model finds only about half of COPD patients.
+
 ## Background and scope
 
 This is an independent Python rebuild of the idea behind a college project, "COPD Exacerbation Detection Using Deep Learning" (MATLAB, EMD + DWT + MFCC + hybrid neural network). No original code was used. The public dataset has **no exacerbation or severity labels**, so this project does **COPD vs non-COPD** only. EMD and DWT from the original were not implemented here, and no accuracy figures from the original are reused.

@@ -1,4 +1,5 @@
 # COPD vs Non-COPD from Lung Sounds (Experimental)
+**Live demo:**https://copd-lung-sound.streamlit.app/
 
 A Python pipeline and Streamlit app that compares a lung sound recording with patterns learned from a public dataset, to explore whether respiratory audio carries a signal for COPD.
 
